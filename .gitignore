@@ -160,3 +160,5 @@ pythontex-files-*/
 
 # Latexian
 TSWLatexianTemp*
+config.bat
+node_modules
